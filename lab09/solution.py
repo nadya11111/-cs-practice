@@ -25,3 +25,7 @@ def cap_above(values: list[float], limit: float) -> list[float]:
     m = a > limit
     a[m] = limit
     return a.tolist()
+def celsius_to_fahrenheit(values: list[float]) -> list[float]:
+    a = np.asarray(values)
+    f = a * 9 / 5 + 32
+    return f.tolist()
