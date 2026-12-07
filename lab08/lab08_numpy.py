@@ -21,14 +21,14 @@ print("С 2 по 5 индекс:", hours[2:6])
 print("Каждый второй:", hours[::2])
 print("В обратном порядке:", hours[::-1])
 
-# Создаем матрицу температур (как в задании)
+
 temperatures = np.array([
     [12, 14, 13, 15],
     [11, 13, 16, 17],
     [10, 12, 15, 18]
 ])
 
-# Выводим характеристики
+
 print("Форма:", temperatures.shape)
 print("Число измерений:", temperatures.ndim)
 print("Число элементов:", temperatures.size)
