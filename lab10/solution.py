@@ -38,3 +38,26 @@ def transpose_matrix(matrix: list[list[float]]) -> list[list[float]]:
     return transposed.tolist()
 
 
+def solve_system(matrix: list[list[float]], vector: list[float]) -> list[float]:
+    arr_m = np.array(matrix)
+    arr_v = np.array(vector)
+    solution = np.linalg.solve(arr_m, arr_v)
+
+    rounded_solution = np.round(solution, 6)
+
+    return rounded_solution.tolist()
+
+
+def tensor_channel_mean(tensor: list) -> list:
+    arr = np.array(tensor)
+    mean_tensor = arr.mean(axis=-1)
+
+    return mean_tensor.tolist()
+
+
+def point_distance(first: list[float], second: list[float]) -> float:
+    arr_first = np.array(first)
+    arr_second = np.array(second)
+    distance = np.linalg.norm(arr_first - arr_second)
+
+    return round(float(distance), 6)
