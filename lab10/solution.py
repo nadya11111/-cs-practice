@@ -31,6 +31,15 @@ def matrix_vector_product(matrix: list[list[float]], vector: list[float]) -> lis
     return result.tolist()
 
 
+def matrix_multiply(left: list[list[float]], right: list[list[float]]) -> list[list[float]]:
+    arr_left = np.array(left)
+    arr_right = np.array(right)
+
+    result = arr_left @ arr_right
+
+    return result.tolist()
+
+
 def transpose_matrix(matrix: list[list[float]]) -> list[list[float]]:
     arr = np.array(matrix)
     transposed = arr.T
